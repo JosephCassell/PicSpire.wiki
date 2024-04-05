@@ -86,7 +86,7 @@
     DELETE /api/posts/{post_id}/unlike
     Response Body:
     {
-    "message": "Unliked successfully"
+    "message": "Unliked successful"
     }
     Error Responses:
     401 Unauthorized: User not authenticated
