@@ -17,6 +17,7 @@ Users
         DELETE /api/users/{user_id}/unfollow
         Response: { "message": "Unfollowed successfully" }
 
+
 Posts
 
     Create Post
@@ -46,3 +47,14 @@ Comments
     Get Post Comments
         GET /api/posts/{post_id}/comments
         Response: [{ "comment_id", "post_id", "user_id", "text", "created_at" }]
+    
+Messages
+
+    Send Message
+        POST /api/messages
+        Body: { "sender_id", "receiver_id", "text"}
+        Response: { "message_id", "sender_id", "receiver_id", "text", "created_at"}
+
+    Get Messages
+        GET /api/messages/{user_id}
+        Response: [{ "message_id", "sender_id", "receiver_id", "text", "created_at"}]
